@@ -1,0 +1,42 @@
+.a1{
+    background-color: #bdc3c7;
+}
+.a2{
+    color: #9b59b6;
+}
+h2{
+    color: orange;
+}
+.a3{
+    color: rgb(74, 74, 177);
+    margin-left: 50px;
+}
+p{
+    background-color: rgb(206, 206, 70);
+}
+.a4 .a41{
+    border: 3px solid rgb(184, 33, 33)
+}
+.hello{
+    background-color: white;
+}
+#special{
+    border: 2px solid rgb(53, 53, 155)
+}
+.a5{
+    font-size: 25px;
+}
+.a41{
+    background-color: gray;
+}
+label{
+    text-transform: uppercase;
+}
+#specail::first-letter{
+    color: green;
+    font-size: 100px;
+   
+}
+h1:hover{
+    color: blue;
+}

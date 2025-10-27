@@ -1,0 +1,38 @@
+.t1{
+    margin-left: 100px;
+    margin-right: 100px;
+    padding: 20px;
+    background-color: aliceblue;
+    border-radius: 10px;
+    margin-bottom: 10px;
+   
+
+
+}
+body{
+    background-color: rgb(224, 105, 105);
+}
+
+#a1{
+    padding: 10px;
+    background-color: rgba(51, 173, 40, 0.333);
+    width: 150px;
+    
+    border-radius: 999px;
+
+}
+#a2{
+    padding: 10px;
+    background-color: rgba(22, 22, 191, 0.333);
+    width: 150px;
+    
+    border-radius: 999px;
+}
+
+#a3{
+    padding: 10px;
+    background-color: rgba(255, 0, 25, 0.333);
+    width: 150px;
+    
+    border-radius: 999px;
+}
